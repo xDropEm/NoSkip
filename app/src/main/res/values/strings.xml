@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoSkip</string>
+    <string name="accessibility_label">NoSkip Lockdown</string>
+    <string name="accessibility_description">Blocks switching away from the NoSkip lock screen while a lockdown is active. Allows the phone dialer and settings.</string>
+</resources>
